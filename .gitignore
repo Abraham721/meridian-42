@@ -1,0 +1,6 @@
+__pycache__/
+*.npy
+*.pyc
+*.FCStd1
+.venv/
+R4/Clean/

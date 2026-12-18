@@ -1,0 +1,208 @@
+﻿PartID,Label,M42_Material,M42_Density_kg_m3,M42_Volume_mm3,M42_Mass_mg,M42_Assumption,M42_Source
+A01,A01    러그 일체형 미들 케이스,M42 R2 SS 316L,8000.0000000000000000,3309.1811046187021930,26473.4488369496175437,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+A02,A02    상부 베젤,M42 R2 SS 316L,8000.0000000000000000,306.4478900403287298,2451.5831203226298385,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+A03,A03    베젤 포인트 링,M42 R2 SS 316L,8000.0000000000000000,7.0360538494454232,56.2884307955633858,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+A04,A04    전면 글라스 패킹,M42 R2 SE NBR 70A equivalent,1200.0000000000000000,14.3894022737181331,17.2672827284617583,"NBR 70A 가정. 소변형 등가값, 압축 및 방수 검증 제외",가정값
+A05,A05    전면 사파이어,M42 R2 AL Corundum,3980.0000000000000000,989.7829243609713785,3939.3360389566660160,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+A06,A06    후면 실 링,M42 R2 SE NBR 70A equivalent,1200.0000000000000000,9.9991616288105547,11.9989939545726667,"NBR 70A 가정. 소변형 등가값, 압축 및 방수 검증 제외",가정값
+A07,A07    시스루 백 링,M42 R2 SS 316L,8000.0000000000000000,346.0991153017166653,2768.7929224137333222,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+A08,A08    후면 유리 패킹,M42 R2 SE NBR 70A equivalent,1200.0000000000000000,12.4529277036380535,14.9435132443656631,"NBR 70A 가정. 소변형 등가값, 압축 및 방수 검증 제외",가정값
+A09,A09    후면 사파이어,M42 R2 AL Corundum,3980.0000000000000000,662.5773629859068024,2637.0579046839088733,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+A10,A10    백 커버 볼트,M42 R2 SS 316L,8000.0000000000000000,0.4433850652040764,3.5470805216326116,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+A11,A11    백 커버 볼트,M42 R2 SS 316L,8000.0000000000000000,0.4433764242489365,3.5470113939914918,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+A12,A12    백 커버 볼트,M42 R2 SS 316L,8000.0000000000000000,0.4433733567028975,3.5469868536231801,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+A13,A13    백 커버 볼트,M42 R2 SS 316L,8000.0000000000000000,0.4433828402082107,3.5470627216656854,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+A14,A14    백 커버 볼트,M42 R2 SS 316L,8000.0000000000000000,0.4433820367269306,3.5470562938154444,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+A15,A15    백 커버 볼트,M42 R2 SS 316L,8000.0000000000000000,0.4433731214028370,3.5469849712226962,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+A16,A16    용두 튜브,M42 R2 SS 316L,8000.0000000000000000,4.7566131801692757,38.0529054413542056,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+A17,A17    용두 패킹,M42 R2 SE NBR 70A equivalent,1200.0000000000000000,0.4630707571391358,0.5556849085669631,"NBR 70A 가정. 소변형 등가값, 압축 및 방수 검증 제외",가정값
+B01,B01    메인 플레이트,M42 R2 BR C26000,8530.0000000000000000,551.9684733268446735,4708.2910774779847998,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B02,B02    무브먼트 고정 링,M42 R2 CE Zirconia,6050.0000000000000000,737.7150977725586927,4463.1763415239802271,지르코니아 가정. 재료 등급 미확정,https://www.ogura-indus.co.jp/en/material/
+B03,B03    무브먼트 받침 링,M42 R2 BR C26000,8530.0000000000000000,140.4111714400028745,1197.7072923832245124,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B04,B04    브리지 스페이서,M42 R2 BR C26000,8530.0000000000000000,6.3199262332633239,53.9089707697361504,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B05,B05    브리지 스페이서,M42 R2 BR C26000,8530.0000000000000000,6.3199262332633230,53.9089707697361433,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B06,B06    브리지 스페이서,M42 R2 BR C26000,8530.0000000000000000,6.3199262332633239,53.9089707697361504,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B07,B07    브리지 스페이서,M42 R2 BR C26000,8530.0000000000000000,6.3199262332633328,53.9089707697362286,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B08,B08    브리지 스페이서,M42 R2 BR C26000,8530.0000000000000000,6.3199262332633239,53.9089707697361504,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B09,B09    브리지 스페이서,M42 R2 BR C26000,8530.0000000000000000,6.3199262332633204,53.9089707697361220,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B10,B10    브리지 스페이서,M42 R2 BR C26000,8530.0000000000000000,6.3199262332633239,53.9089707697361504,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B11,B11    브리지 스페이서,M42 R2 BR C26000,8530.0000000000000000,6.3199262332633239,53.9089707697361504,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B12,B12    배럴 브리지,M42 R2 BR C26000,8530.0000000000000000,44.7773742661377838,381.9510024901553038,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B13,B13    윤열 브리지,M42 R2 BR C26000,8530.0000000000000000,28.8099535296887481,245.7489036082450298,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B14,B14    팔렛 콕,M42 R2 BR C26000,8530.0000000000000000,7.4178662330895451,63.2743989682538128,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B15,B15    밸런스 콕,M42 R2 BR C26000,8530.0000000000000000,21.9563248423679731,187.2874509053988277,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+B16,B16    브리지 나사,M42 R2 ST 100Cr6,7800.0000000000000000,1.6860560175141599,13.1512369366104469,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+B17,B17    브리지 나사,M42 R2 ST 100Cr6,7800.0000000000000000,1.6860454390966466,13.1511544249538446,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+B18,B18    브리지 나사,M42 R2 ST 100Cr6,7800.0000000000000000,1.6860397148676789,13.1511097759678961,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+B19,B19    브리지 나사,M42 R2 ST 100Cr6,7800.0000000000000000,1.6860492783508709,13.1511843711367931,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+B20,B20    브리지 나사,M42 R2 ST 100Cr6,7800.0000000000000000,1.6860552681089562,13.1512310912498585,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+B21,B21    브리지 나사,M42 R2 ST 100Cr6,7800.0000000000000000,1.6860425717938889,13.1511320599923334,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+B22,B22    브리지 나사,M42 R2 ST 100Cr6,7800.0000000000000000,1.6860406660249823,13.1511171949948622,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+B23,B23    브리지 나사,M42 R2 ST 100Cr6,7800.0000000000000000,1.6860530198714527,13.1512135549973319,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+C01,C01    배럴 축 부시,M42 R2 BR C26000,8530.0000000000000000,0.5034842050349150,4.2947202689478248,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+C02,C02    배럴 축 부시,M42 R2 BR C26000,8530.0000000000000000,0.5034842050349149,4.2947202689478239,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+C03,C03    태엽통 축,M42 R2 ST 100Cr6,7800.0000000000000000,4.3323819330064719,33.7925790774504762,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+C04,C04    태엽통 드럼,M42 R2 BR C26000,8530.0000000000000000,54.5906638600811505,465.6583627264922143,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+C05,C05    태엽통 뚜껑,M42 R2 BR C26000,8530.0000000000000000,26.2855737856943641,224.2159443919729256,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+C06,C06    배럴 치환 100T,M42 R2 BR C26000,8530.0000000000000000,5.3491516136493100,45.6282632644286110,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+C07,C07    태엽 허브,M42 R2 ST 100Cr6,7800.0000000000000000,4.8361206070463272,37.7217407349613509,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+C08,C08    주 태엽,M42 R2 MS Nivaflex 45-5,8500.0000000000000000,61.2293191227251228,520.4492125431635259,"주태엽 후보. 와이어 자료로 예비 비교, 스트립 성적서와 토크 곡선 필요",https://vacuumschmelze.com/03_Documents/Brochures/Nivaflex_45_5_en.pdf#page=2
+C09,C09    래칫 휠,M42 R2 ST 100Cr6,7800.0000000000000000,15.6559332961003452,122.1162797095826988,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+C10,C10    래칫 허브 캡,M42 R2 ST 100Cr6,7800.0000000000000000,0.3895637722304416,3.0385974233974449,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D01,D01    용심,M42 R2 ST 100Cr6,7800.0000000000000000,7.7074451862404461,60.1180724526754773,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D02,D02    용두 목,M42 R2 SS 316L,8000.0000000000000000,6.7869679635165721,54.2957437081325764,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+D03,D03    코인 에지 용두,M42 R2 SS 316L,8000.0000000000000000,46.0068055172437482,368.0544441379499858,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+D04,D04    용두 캡,M42 R2 SS 316L,8000.0000000000000000,6.2240228343271422,49.7921826746171376,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+D05,D05    용두 장식,M42 R2 SS 316L,8000.0000000000000000,0.5725552611167467,4.5804420889339736,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+D06,D06    슬라이딩 피니언,M42 R2 ST 100Cr6,7800.0000000000000000,1.7209593718867706,13.4234831007168101,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D07,D07    클러치 홈부,M42 R2 ST 100Cr6,7800.0000000000000000,0.4163395664169883,3.2474486180525086,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D08,D08    와인딩 피니언,M42 R2 ST 100Cr6,7800.0000000000000000,1.9839465846715585,15.4747833604381562,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D09,D09    용심 가이드,M42 R2 ST 100Cr6,7800.0000000000000000,3.0991183209132624,24.1731229031234456,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D10,D10    크라운 휠,M42 R2 ST 100Cr6,7800.0000000000000000,6.6500358983306507,51.8702800069790726,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D11,D11    크라운 휠 축,M42 R2 ST 100Cr6,7800.0000000000000000,1.2836547582567890,10.0125071144029540,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D12,D12    크라운 휠 캡,M42 R2 ST 100Cr6,7800.0000000000000000,0.2538469695953627,1.9800063628438294,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D13,D13    감기 중계 휠,M42 R2 BR C26000,8530.0000000000000000,3.7617964964086998,32.0881241143662095,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+D14,D14    클릭,M42 R2 ST 100Cr6,7800.0000000000000000,0.2119052886961753,1.6528612518301675,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D15,D15    클릭 핀,M42 R2 ST 100Cr6,7800.0000000000000000,0.0168962392732427,0.1317906663312933,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D16,D16    클릭 스프링,M42 R2 SP 12R11 spring steel,7900.0000000000000000,0.2987046927652415,2.3597670728454077,공급 상태와 열처리에 따라 달라짐,https://www.alleima.com/en/technical-center/material-datasheets/strip-steel/alleima-12r11/
+D17,D17    세팅 레버,M42 R2 ST 100Cr6,7800.0000000000000000,1.1406776853158855,8.8972859454639082,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D18,D18    레버 축,M42 R2 ST 100Cr6,7800.0000000000000000,0.2399868911262545,1.8718977507847849,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D19,D19    요크,M42 R2 ST 100Cr6,7800.0000000000000000,1.0342816164069832,8.0673966079744694,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D20,D20    레버 축,M42 R2 ST 100Cr6,7800.0000000000000000,0.2399868911262544,1.8718977507847847,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+D21,D21    요크 스프링,M42 R2 SP 12R11 spring steel,7900.0000000000000000,0.4572721031907482,3.6124496152069105,공급 상태와 열처리에 따라 달라짐,https://www.alleima.com/en/technical-center/material-datasheets/strip-steel/alleima-12r11/
+D22,D22    세팅 레버 점퍼,M42 R2 SP 12R11 spring steel,7900.0000000000000000,0.3233524047266504,2.5544839973405384,공급 상태와 열처리에 따라 달라짐,https://www.alleima.com/en/technical-center/material-datasheets/strip-steel/alleima-12r11/
+D23,D23    시각 조정 휠,M42 R2 BR C26000,8530.0000000000000000,3.1182562803795020,26.5987260716371523,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+D24,D24    시각 조정 휠 축,M42 R2 ST 100Cr6,7800.0000000000000000,0.0988345048819356,0.7709091380790974,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+E01,E01    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5128414387536322,2.0411089262394562,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+E02,E02    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5128414387536321,2.0411089262394557,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+E03,E03    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5318088043996805,2.1165990415107285,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+E04,E04    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5318088043996805,2.1165990415107285,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+E05,E05    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5128414387536335,2.0411089262394615,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+E06,E06    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5128414387536334,2.0411089262394611,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+E07,E07    센터 축,M42 R2 ST 100Cr6,7800.0000000000000000,0.5884931889669320,4.5902468739420703,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+E08,E08    3번 축,M42 R2 ST 100Cr6,7800.0000000000000000,0.3370037490386405,2.6286292425013960,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+E09,E09    4번 축,M42 R2 ST 100Cr6,7800.0000000000000000,0.4957777525919565,3.8670664702172606,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+E10,E10    센터 휠 80T,M42 R2 BR C26000,8530.0000000000000000,9.6766547040430790,82.5418646254874631,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+E11,E11    3번 휠 75T,M42 R2 BR C26000,8530.0000000000000000,5.4599500814049637,46.5733741943843427,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+E12,E12    4번 휠 72T,M42 R2 BR C26000,8530.0000000000000000,6.0902170888724800,51.9495517680822516,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+E13,E13    피니언 10T,M42 R2 ST 100Cr6,7800.0000000000000000,0.6288526829505274,4.9050509270141136,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+E14,E14    피니언 10T,M42 R2 ST 100Cr6,7800.0000000000000000,0.3530245370389227,2.7535913889035970,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+E15,E15    피니언 10T,M42 R2 ST 100Cr6,7800.0000000000000000,0.2046070541885707,1.5959350226708511,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+F01,F01    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5517097257186695,2.1958047083603045,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+F02,F02    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5517097257186694,2.1958047083603041,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+F03,F03    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5318088043996805,2.1165990415107285,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+F04,F04    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5318088043996805,2.1165990415107285,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+F05,F05    덮개 보석,M42 R2 AL Corundum,3980.0000000000000000,0.0703716754404115,0.2800792682528379,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+F06,F06    덮개 보석 테두리,M42 R2 BR C26000,8530.0000000000000000,0.0791681348704627,0.6753041904450470,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+F07,F07    덮개 보석,M42 R2 AL Corundum,3980.0000000000000000,0.0703716754404115,0.2800792682528377,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+F08,F08    덮개 보석 테두리,M42 R2 BR C26000,8530.0000000000000000,0.0791681348704627,0.6753041904450466,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+F09,F09    덮개 보석,M42 R2 AL Corundum,3980.0000000000000000,0.0703716754404115,0.2800792682528379,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+F10,F10    덮개 보석 테두리,M42 R2 BR C26000,8530.0000000000000000,0.0791681348704627,0.6753041904450471,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+F11,F11    덮개 보석,M42 R2 AL Corundum,3980.0000000000000000,0.0703716754404115,0.2800792682528377,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+F12,F12    덮개 보석 테두리,M42 R2 BR C26000,8530.0000000000000000,0.0791681348704627,0.6753041904450466,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+F13,F13    탈진 축,M42 R2 ST 100Cr6,7800.0000000000000000,0.1855098680972330,1.4469769711584173,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+F14,F14    팔렛 축,M42 R2 ST 100Cr6,7800.0000000000000000,0.3370037490386405,2.6286292425013960,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+F15,F15    피니언 6T,M42 R2 ST 100Cr6,7800.0000000000000000,0.0860748718998497,0.6713840008188275,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+F16,F16    탈진바퀴 15T,M42 R2 BR C26000,8530.0000000000000000,1.1367528561248064,9.6965018627445989,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+F17,F17    출구 팔렛 보석,M42 R2 AL Corundum,3980.0000000000000000,0.0156218836292406,0.0621750968443777,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+F18,F18    뱅킹 핀,M42 R2 ST 100Cr6,7800.0000000000000000,0.1099023358005317,0.8572382192441471,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+F19,F19    입구 팔렛 보석,M42 R2 AL Corundum,3980.0000000000000000,0.0156218836292406,0.0621750968443776,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+F20,F20    뱅킹 핀,M42 R2 ST 100Cr6,7800.0000000000000000,0.1099023358005316,0.8572382192441469,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+F21,F21    팔렛 포크,M42 R2 ST 100Cr6,7800.0000000000000000,0.6633304193546519,5.1739772709662848,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+F22,F22    가드 핀,M42 R2 ST 100Cr6,7800.0000000000000000,0.0109324268089537,0.0852729291098391,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+G01,G01    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5128414387536322,2.0411089262394562,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+G02,G02    축받이 루비,M42 R2 AL Corundum,3980.0000000000000000,0.5128414387536322,2.0411089262394562,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+G03,G03    덮개 보석,M42 R2 AL Corundum,3980.0000000000000000,0.0703716754404114,0.2800792682528375,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+G04,G04    덮개 보석 테두리,M42 R2 BR C26000,8530.0000000000000000,0.0791681348704628,0.6753041904450479,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G05,G05    덮개 보석,M42 R2 AL Corundum,3980.0000000000000000,0.0703716754404114,0.2800792682528373,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+G06,G06    덮개 보석 테두리,M42 R2 BR C26000,8530.0000000000000000,0.0791681348704628,0.6753041904450475,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G07,G07    밸런스 축,M42 R2 ST 100Cr6,7800.0000000000000000,0.4957777525919531,3.8670664702172344,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+G08,G08    임펄스 롤러,M42 R2 ST 100Cr6,7800.0000000000000000,1.6438788197042389,12.8222547936930642,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+G09,G09    임펄스 핀,M42 R2 AL Corundum,3980.0000000000000000,0.0359225411974725,0.1429717139659407,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+G10,G10    세이프티 롤러,M42 R2 ST 100Cr6,7800.0000000000000000,0.5231068440766491,4.0802333837978635,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+G11,G11    3스포크 밸런스 휠,M42 R2 BR C26000,8530.0000000000000000,8.0337004505360756,68.5274648430727211,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G12,G12    밸런스 조정추,M42 R2 BR C26000,8530.0000000000000000,0.0209529150349702,0.1787283652482957,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G13,G13    밸런스 조정추,M42 R2 BR C26000,8530.0000000000000000,0.0209529150349702,0.1787283652482957,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G14,G14    밸런스 조정추,M42 R2 BR C26000,8530.0000000000000000,0.0209529150349702,0.1787283652482958,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G15,G15    밸런스 조정추,M42 R2 BR C26000,8530.0000000000000000,0.0209529150349702,0.1787283652482958,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G16,G16    밸런스 조정추,M42 R2 BR C26000,8530.0000000000000000,0.0209529150349702,0.1787283652482959,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G17,G17    밸런스 조정추,M42 R2 BR C26000,8530.0000000000000000,0.0209529150349702,0.1787283652482958,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G18,G18    밸런스 조정추,M42 R2 BR C26000,8530.0000000000000000,0.0209529150349702,0.1787283652482959,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G19,G19    밸런스 조정추,M42 R2 BR C26000,8530.0000000000000000,0.0209529150349702,0.1787283652482959,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G20,G20    헤어스프링 콜릿,M42 R2 BR C26000,8530.0000000000000000,0.4370835027086412,3.7283222781047090,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G21,G21    헤어스프링,M42 R2 HS Ni-Fe equivalent,8100.0000000000000000,0.6401654153128297,5.1853398640339199,Ni-Fe계 등가 가정. 고정 조건 및 온도 의존성 미확인,가정값
+G22,G22    헤어스프링 말뚝,M42 R2 BR C26000,8530.0000000000000000,0.0646445520329174,0.5514180288407853,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+G23,G23    말뚝 지지대,M42 R2 ST 100Cr6,7800.0000000000000000,0.2731032530663980,2.1302053739179043,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H01,H01    표시 감속 기어 20T,M42 R2 ST 100Cr6,7800.0000000000000000,2.5772663692242430,20.1026776799490960,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H02,H02    표시 감속 기어 40T,M42 R2 BR C26000,8530.0000000000000000,5.9464099304821980,50.7228767070131497,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+H03,H03    표시 감속 기어 24T,M42 R2 ST 100Cr6,7800.0000000000000000,3.6687517194186348,28.6162634114653507,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H04,H04    표시 감속 기어 36T,M42 R2 BR C26000,8530.0000000000000000,4.8471897611457635,41.3465286625733626,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+H05,H05    중간 휠 축,M42 R2 ST 100Cr6,7800.0000000000000000,0.6561608956103974,5.1180549857610993,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H06,H06    출력 축 허브,M42 R2 ST 100Cr6,7800.0000000000000000,0.0419509119245194,0.3272171130112516,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H07,H07    캐리어 연결 축,M42 R2 ST 100Cr6,7800.0000000000000000,0.7565740508007626,5.9012775962459481,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H08,H08    표시부 기둥,M42 R2 ST 100Cr6,7800.0000000000000000,1.5769287156547027,12.3000439821066809,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H09,H09    다이얼 나사,M42 R2 ST 100Cr6,7800.0000000000000000,0.2783290442693877,2.1709665453012241,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H10,H10    표시부 기둥,M42 R2 ST 100Cr6,7800.0000000000000000,1.5769287156547025,12.3000439821066792,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H11,H11    다이얼 나사,M42 R2 ST 100Cr6,7800.0000000000000000,0.2783290442693877,2.1709665453012241,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H12,H12    표시부 기둥,M42 R2 ST 100Cr6,7800.0000000000000000,1.5769287156547054,12.3000439821067005,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H13,H13    다이얼 나사,M42 R2 ST 100Cr6,7800.0000000000000000,0.2783290442693875,2.1709665453012228,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+H14,H14    미드나이트 다이얼,M42 R2 BR C26000,8530.0000000000000000,380.4367795541209603,3245.1257295966515812,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J01,J01    고정 태양휠 받침,M42 R2 BR C26000,8530.0000000000000000,0.6320915834949203,5.3917412072116706,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J02,J02    고정 태양 기어 30T,M42 R2 BR C26000,8530.0000000000000000,4.9118865498943398,41.8983922705987197,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J03,J03    3암 위성 캐리어,M42 R2 BR C26000,8530.0000000000000000,41.6064997636159859,354.9034429836443678,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J04,J04    캐리어 고정부,M42 R2 BR C26000,8530.0000000000000000,1.1826784725832704,10.0882473711352958,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J05,J05    캐리어 캡,M42 R2 ST 100Cr6,7800.0000000000000000,0.3216990877275950,2.5092528842752411,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J06,J06    위성 중간 기어 20T,M42 R2 ST 100Cr6,7800.0000000000000000,2.0549797652630670,16.0288421690519236,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J07,J07    위성 기어 40T,M42 R2 BR C26000,8530.0000000000000000,7.9911021569048186,68.1641013983981026,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J08,J08    위성 회전축,M42 R2 ST 100Cr6,7800.0000000000000000,0.2182406611144005,1.7022771566923240,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J09,J09    위성 스러스트 루비,M42 R2 AL Corundum,3980.0000000000000000,0.1099306101344141,0.4375238283349682,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+J10,J10    하부 고정링,M42 R2 ST 100Cr6,7800.0000000000000000,0.0772831792783090,0.6028087983708103,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J11,J11    위성축 캡,M42 R2 ST 100Cr6,7800.0000000000000000,0.1764946752786749,1.3766584671736639,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J12,J12    위성 회전축,M42 R2 ST 100Cr6,7800.0000000000000000,0.3347729386528444,2.6112289214921862,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J13,J13    위성 스러스트 루비,M42 R2 AL Corundum,3980.0000000000000000,0.1099306101344141,0.4375238283349683,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+J14,J14    하부 고정링,M42 R2 ST 100Cr6,7800.0000000000000000,0.0772831792783090,0.6028087983708103,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J15,J15    위성축 캡,M42 R2 BR C26000,8530.0000000000000000,0.1764946752786748,1.5054995801270956,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J16,J16    숫자판 칼라,M42 R2 BR C26000,8530.0000000000000000,0.1405364455886575,1.1987758808712485,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J17,J17    위성 숫자판 1,M42 R2 CE Zirconia,6050.0000000000000000,20.2520263372655229,122.5247593404564128,지르코니아 가정. 재료 등급 미확정,https://www.ogura-indus.co.jp/en/material/
+J18,J18    위성 중간 기어 20T,M42 R2 ST 100Cr6,7800.0000000000000000,2.0549797652630684,16.0288421690519343,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J19,J19    위성 기어 40T,M42 R2 BR C26000,8530.0000000000000000,7.9911021569048142,68.1641013983980599,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J20,J20    위성 회전축,M42 R2 ST 100Cr6,7800.0000000000000000,0.2182406611144009,1.7022771566923269,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J21,J21    위성 스러스트 루비,M42 R2 AL Corundum,3980.0000000000000000,0.1099306101344141,0.4375238283349680,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+J22,J22    하부 고정링,M42 R2 ST 100Cr6,7800.0000000000000000,0.0772831792783090,0.6028087983708099,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J23,J23    위성축 캡,M42 R2 ST 100Cr6,7800.0000000000000000,0.1764946752786750,1.3766584671736648,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J24,J24    위성 회전축,M42 R2 ST 100Cr6,7800.0000000000000000,0.3347729386528449,2.6112289214921902,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J25,J25    위성 스러스트 루비,M42 R2 AL Corundum,3980.0000000000000000,0.1099306101344147,0.4375238283349707,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+J26,J26    하부 고정링,M42 R2 ST 100Cr6,7800.0000000000000000,0.0772831792783092,0.6028087983708118,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J27,J27    위성축 캡,M42 R2 BR C26000,8530.0000000000000000,0.1764946752786744,1.5054995801270923,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J28,J28    숫자판 칼라,M42 R2 BR C26000,8530.0000000000000000,0.1405364455886578,1.1987758808712510,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J29,J29    위성 숫자판 2,M42 R2 CE Zirconia,6050.0000000000000000,20.2520263372655265,122.5247593404564412,지르코니아 가정. 재료 등급 미확정,https://www.ogura-indus.co.jp/en/material/
+J30,J30    위성 중간 기어 20T,M42 R2 ST 100Cr6,7800.0000000000000000,2.0549797652630644,16.0288421690519023,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J31,J31    위성 기어 40T,M42 R2 BR C26000,8530.0000000000000000,7.9911021569048115,68.1641013983980315,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J32,J32    위성 회전축,M42 R2 ST 100Cr6,7800.0000000000000000,0.2182406611144009,1.7022771566923269,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J33,J33    위성 스러스트 루비,M42 R2 AL Corundum,3980.0000000000000000,0.1099306101344142,0.4375238283349687,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+J34,J34    하부 고정링,M42 R2 ST 100Cr6,7800.0000000000000000,0.0772831792783091,0.6028087983708114,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J35,J35    위성축 캡,M42 R2 ST 100Cr6,7800.0000000000000000,0.1764946752786749,1.3766584671736646,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J36,J36    위성 회전축,M42 R2 ST 100Cr6,7800.0000000000000000,0.3347729386528450,2.6112289214921907,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J37,J37    위성 스러스트 루비,M42 R2 AL Corundum,3980.0000000000000000,0.1099306101344138,0.4375238283349668,방향별 물성을 등방성으로 근사,https://www.ogura-indus.co.jp/en/material/
+J38,J38    하부 고정링,M42 R2 ST 100Cr6,7800.0000000000000000,0.0772831792783092,0.6028087983708117,강재 대푯값. 경도·열처리·접촉쌍 미확정,https://www.zollern.com/fileadmin/data/ZMB_Wellen_Leisten/files/en/ZOLLERN-Datenblatt_Rolling_bearing_steel_100Cr6_1.3505_Eng.pdf
+J39,J39    위성축 캡,M42 R2 BR C26000,8530.0000000000000000,0.1764946752786744,1.5054995801270923,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J40,J40    숫자판 칼라,M42 R2 BR C26000,8530.0000000000000000,0.1405364455886578,1.1987758808712510,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J41,J41    위성 숫자판 3,M42 R2 CE Zirconia,6050.0000000000000000,20.2520263372655549,122.5247593404566118,지르코니아 가정. 재료 등급 미확정,https://www.ogura-indus.co.jp/en/material/
+J42,J42    120도 분 눈금 링,M42 R2 CE Zirconia,6050.0000000000000000,430.4517828292870263,2604.2332861171862533,지르코니아 가정. 재료 등급 미확정,https://www.ogura-indus.co.jp/en/material/
+J43,J43    챕터 링 지지대,M42 R2 BR C26000,8530.0000000000000000,476.9345929530571198,4068.2520778895768672,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+J44,J44    외곽 금색 테두리,M42 R2 BR C26000,8530.0000000000000000,3.7035607474639392,31.5913731758673997,황동 대입. 금색·청색 등 마감과 별도,https://alloys.copper.org/alloy/C26000
+K01,K01    스프링 바 몸통,M42 R2 SS 316L,8000.0000000000000000,22.2066618311649044,177.6532946493192355,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+K02,K02    스프링 바 핀,M42 R2 SS 316L,8000.0000000000000000,1.7878414862409100,14.3027318899272800,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+K03,K03    스프링 바 핀,M42 R2 SS 316L,8000.0000000000000000,1.7878414862409100,14.3027318899272800,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+K04,K04    스프링 바 탄성체,M42 R2 SB 12R11 sleeve equivalent,7900.0000000000000000,3.6966900843305508,29.2038516662113494,12R11 중공 슬리브 가정. 실제 코일 및 예압 미반영,https://www.alleima.com/en/technical-center/material-datasheets/strip-steel/alleima-12r11/
+K05,K05    버클 쪽 스트랩,M42 R2 LE Laminated leather equivalent,850.0000000000000000,3156.8010588981792353,2683.2809000634524637,가죽·안감 균질화 가정. 실제 층별 이방성 미반영,가정값
+K06,K06    스프링 바 몸통,M42 R2 SS 316L,8000.0000000000000000,22.2066618311649044,177.6532946493192355,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+K07,K07    스프링 바 핀,M42 R2 SS 316L,8000.0000000000000000,1.7878414862409100,14.3027318899272800,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+K08,K08    스프링 바 핀,M42 R2 SS 316L,8000.0000000000000000,1.7878414862409098,14.3027318899272782,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+K09,K09    스프링 바 탄성체,M42 R2 SB 12R11 sleeve equivalent,7900.0000000000000000,3.6966900843305508,29.2038516662113494,12R11 중공 슬리브 가정. 실제 코일 및 예압 미반영,https://www.alleima.com/en/technical-center/material-datasheets/strip-steel/alleima-12r11/
+K10,K10    긴 스트랩,M42 R2 LE Laminated leather equivalent,850.0000000000000000,4452.5287920524024230,3784.6494732445421505,가죽·안감 균질화 가정. 실제 층별 이방성 미반영,가정값
+K11,K11    스트랩 고리,M42 R2 LE Laminated leather equivalent,850.0000000000000000,149.6733699999998919,127.2223644999999124,가죽·안감 균질화 가정. 실제 층별 이방성 미반영,가정값
+K12,K12    스트랩 고리,M42 R2 LE Laminated leather equivalent,850.0000000000000000,149.6733699999999772,127.2223644999999834,가죽·안감 균질화 가정. 실제 층별 이방성 미반영,가정값
+K13,K13    핀 버클 프레임,M42 R2 SS 316L,8000.0000000000000000,116.3586237896236071,930.8689903169888566,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+K14,K14    버클 축,M42 R2 SS 316L,8000.0000000000000000,16.0483988142629244,128.3871905141033949,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
+K15,K15    버클 텅,M42 R2 SS 316L,8000.0000000000000000,19.0003437022584940,152.0027496180679520,외장재 가정. 표면처리와 경도 미지정,https://www.alleima.com/en/technical-center/material-datasheets/bar-and-hollow-bar/bar/sanmac-316316l/
